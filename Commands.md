@@ -35,4 +35,4 @@ Imports a config and **OVERWRITES** your current one with the one you're importi
 > - `<.config / .profile> save main` (save your current settings to a config named `main`)
 > - `<.config / .profile> save <name for this config>` (save your current settings as `<name for this config>`, which we will overwrite with the actual config data)
 > - `<.config / .profile> import <config/config data/config json>` (imports the config and overwrites the data for this current config, which we backed up, so we're safe)
-> Then, you will be able to use it, and then do (optionally you can save your edits for this config using `<.config / .profile> save <name for this config>`) `<.config / .profile> load main` when you're done.
+> Then, you will be able to use it, and then do (optionally you can save your edits for this config using `<.config / .profile> save <name for this config>`) `<.config / .profile> load main` when you want to switch back.
