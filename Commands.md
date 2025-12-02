@@ -9,7 +9,7 @@ binds a module to a key
 
 ## .panic
 
-Disables all modules (broken, because the [switch case](https://github.com/ProgMEM-CC/miniblox.impact.client.updatedv2/blob/e65e19bc8e9de7e7f83edd6498fa34b8d622eb48/vav4inject.js#L684) doesn't start with the command prefix / `.`, I'll fix it later).
+Disables all modules (fixed)
 
 # `.config` / `.profile`
 
