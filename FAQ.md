@@ -4,11 +4,11 @@
 
 ### Why doesn't this work anymore?
 
-It does work! Vector just patched the settings we have in it by default (VALUE PATCH LOL) Change your StartX and StartZ to anything in the range of like -1K to 1K or use these (he'll probably value patch these too, also I need to find the exact range so you have more options or something idk):
+It does work! Vector just patched the settings we have in it by default (VALUE PATCH LOL) Change your StartX and StartZ to anything in the range of `-16e5` to `16e5` or use these (he'll probably value patch these too, the range is an estimation so it might not be too accurate):
 
 <img width="217" height="70" alt="image" src="https://github.com/user-attachments/assets/676a8617-7d02-4b72-b019-e7a565e2a7fc" />
 
-PPT (Packets Per Tick) isn't value patched, so you can keep your PPS set to whatever it is currently or use `67` PPT.
+PPT (Packets Per Tick) isn't value patched, so you can keep your PPT set to whatever it is currently or use `67` PPT.
 Note that the server will do ~2 ticks in between the little breathing room that is determined by your ping and the PPT, so wait ~3 seconds before leaving.
 
 ## AntiBan
