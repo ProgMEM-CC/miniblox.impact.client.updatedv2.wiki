@@ -4,7 +4,7 @@
 
 ### Why doesn't this work anymore?
 
-It does! Vector just patched the settings we have in it by default (VALUE PATCH LOL) Change your StartX and StartZ to anything in the range of like -1K to 1K or use these (he'll probably value patch these too, also I need to find the exact range so you have more options or something idk):
+It does work! Vector just patched the settings we have in it by default (VALUE PATCH LOL) Change your StartX and StartZ to anything in the range of like -1K to 1K or use these (he'll probably value patch these too, also I need to find the exact range so you have more options or something idk):
 
 <img width="217" height="70" alt="image" src="https://github.com/user-attachments/assets/676a8617-7d02-4b72-b019-e7a565e2a7fc" />
 
