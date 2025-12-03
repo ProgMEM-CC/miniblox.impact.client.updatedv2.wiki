@@ -1,14 +1,10 @@
-# Script Manager Quick Start
-
-## 5-Minute Guide
-
-### Step 1: How to Open `Script Manager`?
+## Step 1: Open `Script Manager`
 
 - Press `\` (Backslash) to open ClickGUI
 - Click `Misc` → Toggle `ScriptManager` on!
 - Or you can type `.scriptmanager` in chat
 
-### Step 2: Create Your First Script
+## Step 2: Create Your First Script
 
 1. Click on "✏️ Write Code"
 2. Enter a name: `MyFirstScript`
@@ -35,7 +31,7 @@ new Module("HelloWorld", function(enabled) {
 6. And open the ClickGUI → And click on the `Scripts` category
 7. Finally, toggle the `HelloWorld` module!
 
-### Step 3: Load the Existing Scripts
+## Step 3: Load the Existing Scripts
 
 To load scripts from the BETA folder:
 1. Click "📁 Load File"
