@@ -67,3 +67,6 @@ AntiBan, by default, has the account generator disabled.
 This is because most servers allow non-accounts, and the account generator option currently requires external software (the [API Server] inside the account generator) due to [Same Origin Policy](https://developer.mozilla.org/en-US/docs/Web/Security/Same-origin_policy) blocking requests unless CORS headers allow so.
 To enable account generator, open the ClickGUI and press the checkbox in AntiBan's settings for `AccountGen`.
 If you e.g. host the API server on a different port or host it on an external server (MAKE SURE TO PORT FORWARD THE PORT IT'S RUNNING ON IN THE CASE OF AN EXTERNAL SERVER!!), change the `GenServer` endpoint to `http(s if you're running it on a different server and it has certificates enabled)://(server host/IP/domain name):(server port)/generate`.
+
+[account generator]: https://codeberg.org/ForMiniblox/acc-gen
+[API Server]: https://codeberg.org/RealPacket/miniblox-acc-gen#api-server
