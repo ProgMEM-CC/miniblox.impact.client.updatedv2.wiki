@@ -4,6 +4,9 @@
 
 ### Why doesn't this work anymore?
 
+> [!IMPORTANT]
+> Changes to StartX and StartZ don't take effect while ServerCrasher is on, so you will have to re-toggle it if you already had it on before changing them.
+
 It does work! Vector just patched the settings we have in it by default (VALUE PATCH LOL) Change your StartX and StartZ to anything in the range of `-16e5` to `16e5` or use these (he'll probably value patch these too, the range is an estimation so it might not be too accurate):
 
 <img width="217" height="70" alt="image" src="https://github.com/user-attachments/assets/676a8617-7d02-4b72-b019-e7a565e2a7fc" />
