@@ -1,5 +1,5 @@
 Welcome to the Impact for Miniblox wiki!
-Impact for Miniblox is a fork of [Vape for Miniblox](https://codeberg.org/RealPacket/VapeForMiniblox), which is a updated fork of 7GrandDadPGN's Vape for Miniblox script.
+Impact for Miniblox is a fork of [Vape for Miniblox](https://codeberg.org/Miniblox/Vape), which is a updated fork of 7GrandDadPGN's Vape for Miniblox script.
 
 I don't know what to really put here, but I'll put some stuff here, it'll probably just be a bunch of wikis of how to use some features.
 
