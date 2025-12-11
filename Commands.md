@@ -1,7 +1,6 @@
-# I'm bored
+# (Should be all) Commands
 
-lol,
-not all commands are listed as usual.
+This should be exhaustive, and it includes some Impact-only commands.
 
 ## .bind <module> <key>
 
