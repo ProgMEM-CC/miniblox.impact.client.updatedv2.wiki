@@ -6,7 +6,7 @@
 
 > [!IMPORTANT]
 > Make sure that, if your userscript manager of choice is using Manifest v3+, that you allow User Scripts in the extension options:
-> e.g. for Tampermonkey: https://www.tampermonkey.net/faq.php#Q208
+> e.g. for Tampermonkey: https://www.tampermonkey.net/faq.php#Q209
 
 We have seen that some people using Chromium / Chrome-based browsers (e.g. Ungoogled Chromium, Chrome itself, Brave, Edge, Opera, Opera Chinese Gaming Malware edition (incorrectly known as Opera GX), Comet) (including @DataM0del / the only person who maintains this wiki LOL) have a problem when using Tampermonkey for injection. It happen because e.g. Tampermonkey might run the script too late, and by then, the game's script which we need to hook, will be hooked too late, and the changes won't apply.
 Try using Violentmonkey for these platforms, although since Violentmonkey is Manifest v2, Chrome says they will (soon?, has it already happened?) deprecate it and make it unusable. Most Chromium forks will probably support Manifest v2 for as long as they can (Edge) OR as long as their fork isn't deprecated (might also be Edge, Brave said this, probably Opera &/or their Chinese Gaming Malware edition, and maybe also Comet).
