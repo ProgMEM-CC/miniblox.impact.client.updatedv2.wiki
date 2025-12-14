@@ -1,5 +1,12 @@
 # FAQ
 
+## Injection
+
+### Why does it not seem to inject?
+
+We have seen that some people using Chromium / Chrome-based browsers (e.g. Ungoogled Chromium, Chrome itself, Brave, Edge, Opera, Opera Chinese Gaming Malware edition (incorrectly known as Opera GX), Comet) (including @DataM0del / the only person who maintains this wiki LOL) have a problem when using Tampermonkey for injection. It happen because e.g. Tampermonkey might run the script too late, and by then, the game's script which we need to hook, will be hooked too late, and the changes won't apply.
+Try using Violentmonkey for these platforms, although since Violentmonkey is Manifest v2, Chrome says they will (soon?, has it already happened?) deprecate it and make it unusable. Most Chromium forks will probably support Manifest v2 for as long as they can (Edge) OR as long as their fork isn't deprecated (might also be Edge, Brave said this, probably Opera &/or their Chinese Gaming Malware edition, and maybe also Comet).
+
 ## ServerCrasher
 
 ### Why doesn't this work anymore?
@@ -68,5 +75,5 @@ This is because most servers allow non-accounts, and the account generator optio
 To enable account generator, open the ClickGUI and press the checkbox in AntiBan's settings for `AccountGen`.
 If you e.g. host the API server on a different port or host it on an external server (MAKE SURE TO PORT FORWARD THE PORT IT'S RUNNING ON IN THE CASE OF AN EXTERNAL SERVER!!), change the `GenServer` endpoint to `http(s if you're running it on a different server and it has certificates enabled)://(server host/IP/domain name):(server port)/generate`.
 
-[account generator]: https://codeberg.org/ForMiniblox/acc-gen
+[account generator]: https://codeberg.org/Miniblox/acc-gen
 [API Server]: https://codeberg.org/RealPacket/miniblox-acc-gen#api-server
