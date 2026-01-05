@@ -19,6 +19,9 @@ As a last resort, you can also user Tampermonkey Legacy or Violentmonkey from [t
 
 ### Why doesn't this work anymore?
 
+> [!WARNING]
+> Vector seems to have patched ServerCrasher (finally..?). Maybe one day I will get an idea and make a new one!
+
 > [!IMPORTANT]
 > Changes to StartX and StartZ don't take effect while ServerCrasher is on, so you will have to re-toggle it if you already had it on before changing them.
 
