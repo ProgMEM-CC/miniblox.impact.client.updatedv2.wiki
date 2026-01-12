@@ -1,11 +1,6 @@
-> [!WARNING]
-> This feature is not in the main branch yet!
-> See [PR #101](https://github.com/ProgMEM-CC/miniblox.impact.client.updatedv2/pull/101)
-
 # Dynamic Island Design Document
 
 ## Overview
-
 An iPhone-inspired dynamic information display UI for miniblox.io Impact Client.
 Each module can freely request display content, with the latest request always taking priority.
 
@@ -45,6 +40,7 @@ Immediately return to default display
 ## Element Types
 
 ### text - Text Display
+
 ```javascript
 {
   type: "text",
@@ -60,6 +56,7 @@ Immediately return to default display
 ```
 
 ### progress - Progress Bar
+
 ```javascript
 {
   type: "progress",
@@ -75,6 +72,7 @@ Immediately return to default display
 ```
 
 ### toggle - Toggle Switch
+
 ```javascript
 {
   type: "toggle",
@@ -101,6 +99,7 @@ Immediately return to default display
 ```
 
 ### variable - Variable Display (Real-time Update)
+
 ```javascript
 {
   type: "variable",
@@ -118,11 +117,13 @@ Immediately return to default display
 ## Animation Specifications
 
 ### Size Changes
+
 - Transitions directly from current size → next size
 - CSS transition: `width 0.3s ease-out, height 0.3s ease-out`
 - No intermediate states (no jank)
 
 ### Toggle Switch
+
 - When `animate: true`:
   - Inner circle slides from opposite side to current state
   - CSS transition: `transform 0.3s ease-out`
@@ -138,6 +139,7 @@ Immediately return to default display
 ## Usage Examples
 
 ### Module Toggle Display
+
 ```javascript
 new Module("KillAura", function(enabled) {
   dynamicIsland.show({
@@ -155,6 +157,7 @@ new Module("KillAura", function(enabled) {
 ```
 
 ### Progress Display
+
 ```javascript
 tickLoop["FastBreak"] = function() {
   const progress = (Date.now() - breakStart) / 1000;
@@ -174,6 +177,7 @@ tickLoop["FastBreak"] = function() {
 ```
 
 ### Variable Display
+
 ```javascript
 dynamicIsland.show({
   duration: 0,
@@ -195,10 +199,10 @@ dynamicIsland.show({
 ## Module Configuration
 
 ### Category
-
 `Render`
 
 ### Options
+
 - `Position`: String - "Top Center" / "Top Left" / "Top Right"
 - `Scale`: Number - 0.5 ~ 2.0 (default: 1.0)
 
@@ -208,13 +212,14 @@ dynamicIsland.show({
 
 When Dynamic Island module is enabled and no requests are active:
 - Client name + version
+- Username (if available)
 - FPS + Ping
 
 ---
 
 ## Automatic Module Toggle Display
 
-Integrated into `Module.toggle()`, automatically displays on all module toggles:
+Integrated into `Module.prototype.toggle()`, automatically displays on all module toggles:
 ```javascript
 moduleToggleDisplay.show(moduleName, enabled);
 ```
@@ -241,7 +246,7 @@ top: 15px;
 left: 50%;
 transform: translateX(-50%);
 background: rgba(0, 0, 0, 0.75);
-backdrop-filter: blur(10px);
+backdrop-filter: blur(20px);
 border-radius: 20px;
 box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
 transition: width 0.3s ease-out, height 0.3s ease-out;
