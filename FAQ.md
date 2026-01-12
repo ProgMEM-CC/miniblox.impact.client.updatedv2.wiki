@@ -19,18 +19,20 @@ As a last resort, you can also user Tampermonkey Legacy or Violentmonkey from [t
 
 ### Why doesn't this work anymore?
 
-> [!WARNING]
-> Vector seems to have patched ServerCrasher (finally..?). Maybe one day I will get an idea and make a new one!
-
 > [!IMPORTANT]
 > Changes to StartX and StartZ don't take effect while ServerCrasher is on, so you will have to re-toggle it if you already had it on before changing them.
 
 It does work! Vector just patched the settings we have in it by default (VALUE PATCH LOL) Change your StartX and StartZ to anything in the range of `-16e5` to `16e5` or use these (he'll probably value patch these too, the range is an estimation so it might not be too accurate):
 
-<img width="217" height="70" alt="image" src="https://github.com/user-attachments/assets/676a8617-7d02-4b72-b019-e7a565e2a7fc" />
+One of our discord members has seen success using these settings:
+- StartX: 10
+- StartZ: 10
+- Packets Per Tick (PPT): 10
 
-PPT (Packets Per Tick) isn't value patched, so you can keep your PPT set to whatever it is currently or use `67` PPT.
-Note that the server will do ~2 ticks in between the little breathing room that is determined by your ping and the PPT, so wait ~3 seconds before leaving.
+The old values are:
+- StartX: 0
+- StartZ: 0
+- Packets Per Tick (PPT): i.e. 16, didn't matter (or does it still not matter now?)
 
 ## AntiBan
 
