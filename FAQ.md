@@ -29,7 +29,7 @@ One of our discord members has seen success using these settings:
 - StartZ: 10
 - Packets Per Tick (PPT): 10
 
-The old values are:
+The old values are (value patched?):
 - StartX: 0
 - StartZ: 0
 - Packets Per Tick (PPT): i.e. 16, didn't matter (or does it still not matter now?)
