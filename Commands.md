@@ -28,7 +28,7 @@ Lists all binds, useful in case you are using someone else's binds and don't kno
 
 Lists all settings for `<module>`
 
-## `<module> <setting> <new value>`
+### `<module> <setting> <new value>`
 
 Sets the setting named `<setting>` in `<module>` to `<new value>`
 
