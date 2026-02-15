@@ -9,6 +9,5 @@ Impact for Miniblox adds the following (non-exhaustive, not all of them are list
 
 - ClickGUI (it fixes the client being Myau)
 - Script Manager (I should probably add this into Vape, but I won't because of security issues)
-- AutoFunnyChat (sends messages)
 - an IRC
 - In-Game client issue reporting feature via `.report` command (just open a new tab...)
