@@ -19,7 +19,7 @@ As a last resort, you can also user Tampermonkey Legacy or Violentmonkey from [t
 
 ### Why doesn't this work anymore?
 
-> [!CRITICAL]
+> [!CAUTION]
 > Vector patched Server Crasher using basic rate limiting.
 > We don't know if we'll find a new one or will just continue on, but RIP server crasher 2024-early 2026!
 
