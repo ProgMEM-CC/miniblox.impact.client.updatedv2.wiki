@@ -19,10 +19,14 @@ As a last resort, you can also user Tampermonkey Legacy or Violentmonkey from [t
 
 ### Why doesn't this work anymore?
 
-> [!IMPORTANT]
-> Changes to StartX and StartZ don't take effect while ServerCrasher is on, so you will have to re-toggle it if you already had it on before changing them.
+> [!CRITICAL]
+> Vector patched Server Crasher using basic rate limiting.
+> We don't know if we'll find a new one or will just continue on, but RIP server crasher 2024-early 2026!
 
-It does work! Vector just patched the settings we have in it by default (VALUE PATCH LOL) Change your StartX and StartZ to anything in the range of `-16e5` to `16e5` or use these (he'll probably value patch these too, the range is an estimation so it might not be too accurate):
+> [!IMPORTANT]
+> ~~Changes to StartX and StartZ don't take effect while ServerCrasher is on, so you will have to re-toggle it if you already had it on before changing them.~~
+
+~~It does work! Vector just patched the settings we have in it by default (VALUE PATCH LOL) Change your StartX and StartZ to anything in the range of `-16e5` to `16e5` or use these (he'll probably value patch these too, the range is an estimation so it might not be too accurate):
 
 One of our discord members has seen success using these settings:
 - StartX: 10
@@ -32,7 +36,7 @@ One of our discord members has seen success using these settings:
 The old values are (value patched?):
 - StartX: 0
 - StartZ: 0
-- Packets Per Tick (PPT): i.e. 16, didn't matter (or does it still not matter now?)
+- Packets Per Tick (PPT): i.e. 16, didn't matter (or does it still not matter now?)~~
 
 ## AntiBan
 
