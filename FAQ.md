@@ -26,7 +26,7 @@ As a last resort, you can also user Tampermonkey Legacy or Violentmonkey from [t
 > [!IMPORTANT]
 > ~~Changes to StartX and StartZ don't take effect while ServerCrasher is on, so you will have to re-toggle it if you already had it on before changing them.~~
 
-~~It does work! Vector just patched the settings we have in it by default (VALUE PATCH LOL) Change your StartX and StartZ to anything in the range of `-16e5` to `16e5` or use these (he'll probably value patch these too, the range is an estimation so it might not be too accurate):~~
+~~Vector just patched the settings we have in it by default (VALUE PATCH LOL) Change your StartX and StartZ to anything in the range of `-16e5` to `16e5` or use these (he'll probably value patch these too, the range is an estimation so it might not be too accurate):~~
 
 ~~One of our discord members has seen success using these settings:~~
 - ~~StartX: 10~~
