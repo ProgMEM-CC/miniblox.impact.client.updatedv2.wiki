@@ -50,6 +50,10 @@ Saves your current settings as a config / profile named `<name>`.
 
 Loads a config named `<name>`.
 
+### export
+
+Exports your current config into the clipboard.
+
 ### import <config/config data/config json>
 
 Imports a config and **OVERWRITES** your current one with the one you're importing.
